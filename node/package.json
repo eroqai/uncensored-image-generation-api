@@ -1,0 +1,14 @@
+{
+  "name": "uncensored-image-generation-api",
+  "private": true,
+  "description": "Generate and edit images with eroq's API (https://eroq.ai/docs/images) using Node's built-in fetch. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "generate": "node generate.mjs",
+    "check": "node --check generate.mjs"
+  }
+}
