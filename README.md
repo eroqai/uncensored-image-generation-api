@@ -18,7 +18,7 @@ Read on each company's own pages (home, generator, pricing, terms, privacy and c
 
 | | What renders, by its pages | Account | Free | Written policy | Privacy | API |
 | --- | --- | --- | --- | --- | --- | --- |
-| **eroq** | Dark fiction on its own engines | Yes | 40 credits, no card | [Acceptable-use policy](https://eroq.ai/legal/aup) | Private mode keeps no file; never trained on | Yes |
+| **eroq** | Dark fiction on its own engines | Yes; [a small demo](https://huggingface.co/spaces/eroqai/uncensored-image-generator?utm_source=eroq&utm_medium=github&utm_campaign=no-signup) without one | 40 credits, no card | [Acceptable-use policy](https://eroq.ai/legal/aup) | Private mode keeps no file; never trained on | Yes |
 | Venice | Says every tier includes uncensored models | Yes | 15 image prompts a day | Terms of service | Private mode keeps no prompt or response | Yes |
 | Perchance | Returns what you prompt for | No | Unlimited, with ads | Docs: "prompt responsibly" | Not stored unless saved to a gallery | Plugins, not a public API |
 | Unrestrictable | No filter rewriting the prompt | For images | A few images a day | Refuses anything involving a minor | Says no prompt logs | Yes |
@@ -29,7 +29,7 @@ Read on each company's own pages (home, generator, pricing, terms, privacy and c
 
 **Where eroq is not the pick:**
 
-- **Free pictures with no account:** Perchance. eroq needs an account (Google in one click, or an email), and its 40 credits are given once, at signup.
+- **Unlimited free pictures with no account:** Perchance. eroq's [free demo on Hugging Face](https://huggingface.co/spaces/eroqai/uncensored-image-generator?utm_source=eroq&utm_medium=github&utm_campaign=no-signup) needs no account but stops at 5 still images a day per visitor, from a stock of 300 a day shared by everyone that can run out, and it is not private mode. The studio and the API need an account (Google in one click, or an email), and its 40 credits are given once, at signup.
 - **Nothing may leave your machine:** an open model on your own GPU. With any online service, eroq included, your request leaves your machine.
 - **Anime with community LoRAs:** PixAI or Tensor.Art, which are community model hubs.
 - **Lettering on a poster or a sign:** Eroq Uncensored and Eroq One garble text. The named models on eroq (GPT Image 2.5, Nano Banana, Flux 3) set it, under their makers' filters.
@@ -38,7 +38,7 @@ The longer write-up, with one section per generator and its sources: [Best uncen
 
 ### Free, and without an account?
 
-Also read on their own pages on **11 December 2026**. We make eroq (last row).
+Also read on their own pages on **11 December 2026**. We make eroq (last row, updated on 27 December 2026).
 
 | Generator | Without an account | Free, by its pages | Policy, by its pages |
 | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Also read on their own pages on **11 December 2026**. We make eroq (last row).
 | Kyrune | No | 10 credits to start, then 3 a day | Bans sexual content in any form, gore, real people without consent |
 | Venice | No | 15 image prompts a day on base models | Bans sexual material involving minors and a likeness used without consent; says every tier includes uncensored models |
 | SeaArt | Not stated | About 21 images a day | G-rated images only; no images of public figures |
-| **eroq** | No | 40 credits once, no card | Fiction only; nothing involving minors, no real identifiable people without consent, nothing illegal |
+| **eroq** | Yes, in [its demo on Hugging Face](https://huggingface.co/spaces/eroqai/uncensored-image-generator?utm_source=eroq&utm_medium=github&utm_campaign=no-signup), still images only; no for the studio and the API | Demo: 5 images a day per visitor, from 300 a day shared by everyone. Account: 40 credits once, no card | Fiction only; nothing involving minors, no real identifiable people without consent, nothing illegal |
 
 Write-up: [Free uncensored AI image generators without sign-up](https://eroq.ai/blog/free-uncensored-ai-image-generators-without-sign-up).
 
@@ -258,7 +258,7 @@ Yes. By their pages on 11 December 2026, eroq, Venice, Unrestrictable and Grok h
 
 ### Is there a free uncensored AI image generator?
 
-Perchance is free and unlimited with no account, paid for by ads. Venice's free plan gives 15 image prompts a day after sign-up. eroq gives 40 credits once at signup, no card: four images on Eroq Uncensored or Eroq One, two on Eroq Phone Uncensored.
+Perchance is free and unlimited with no account, paid for by ads. Venice's free plan gives 15 image prompts a day after sign-up. eroq has a [free demo on Hugging Face](https://huggingface.co/spaces/eroqai/uncensored-image-generator?utm_source=eroq&utm_medium=github&utm_campaign=no-signup) with no account (5 still images a day per visitor, while a stock of 300 a day shared by everyone lasts; not private mode), and gives 40 credits once at signup, no card: four images on Eroq Uncensored or Eroq One, two on Eroq Phone Uncensored.
 
 ### Which uncensored image generator is the most private?
 
